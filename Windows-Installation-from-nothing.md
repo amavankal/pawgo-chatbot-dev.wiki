@@ -1,6 +1,8 @@
 # Windows Setup from nothing
 
-These commands will walk you through using the `winget` package manager (Windows' default package manager that comes installed with Windows) to install the necessary tools you'll need to run the commands in the README, if you don't already have them installed. It also says how to clone the repo. Once you've got through this section you can follow the setup instructions in the README.
+These commands will walk you through using the `winget` package manager (Windows' default package manager that comes installed with Windows) to install the necessary tools you'll need to run the commands in the README, if you don't already have them installed. It also says how to clone the repo.
+
+Once you've got through this section you can follow the setup instructions in the README.
 
 [TLDR](#TLDR) (at your own risk)
 
