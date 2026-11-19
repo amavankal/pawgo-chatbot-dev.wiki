@@ -18,7 +18,7 @@ Access your terminal by pressing `Windows Key + R` to open the Run Command, then
 </summary>
 
 ```powershell
-winget install Microsoft.VisualStudioCode
+winget install Microsoft.VisualStudioCode --source winget
 ```
 </details>
 
@@ -30,7 +30,7 @@ winget install Microsoft.VisualStudioCode
 </summary>
 
 ```powershell
-winget install Microsoft.Git
+winget install Microsoft.Git --source winget
 ```
 
 If this is your first time installing Git, you should also [configure Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup). The linked docs have quite a few setup commands that you should totally follow, but the actual important thing you need to do right now is configure your name and email (needed for you to make commits). **Replace the placeholders with your ACTUAL information**.
@@ -103,8 +103,8 @@ Now you're all done! Read the setup instructions in the README to finish project
 In Admin terminal: (**Replace the git configs with your ACTUAL information**) 
 
 ```powershell
-winget install Microsoft.VisualStudioCode
-winget install Microsoft.Git
+winget install Microsoft.VisualStudioCode --source winget
+winget install Microsoft.Git --source winget
 git config --global user.name "First Last"
 git config --global user.email youremail@example.com
 winget install OpenJS.NodeJS.LTS
