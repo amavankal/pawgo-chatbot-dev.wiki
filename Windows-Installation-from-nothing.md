@@ -54,7 +54,7 @@ You do not need to install NodeJS and `npm` if they're already installed. If <co
 This command has you install the **Long-Term Support** version of NodeJS, which is more stable due to guaranteed support and bug fixes from the OpenJS foundation.
 
 ```powershell
-winget install OpenJS.NodeJS.LTS
+winget install OpenJS.NodeJS.LTS --source winget
 ```
 </details>
 
@@ -107,7 +107,7 @@ winget install Microsoft.VisualStudioCode --source winget
 winget install Microsoft.Git --source winget
 git config --global user.name "First Last"
 git config --global user.email youremail@example.com
-winget install OpenJS.NodeJS.LTS
+winget install OpenJS.NodeJS.LTS --source winget
 Set-ExecutionPolicy Bypass
 ```
 
